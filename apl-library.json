@@ -3,7 +3,7 @@
  "package": "torchreid",
  "version": "1.0.0",
  "title": "مكتبة torchreid للغة APL",
- "description": "مكتبة torchreid للغة APL. كلمات عربية للغة APL تلف حزمة torchreid.",
+ "description": "إعادة التعرّف على الأشخاص بالصور بأسماء عربية: البيانات والتدريب.",
  "entry": "torchreid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
